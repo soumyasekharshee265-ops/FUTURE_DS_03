@@ -1,0 +1,51 @@
+SN,Course Name,Total Feedback Given,Total Configuration,Question,Weightage 1,Weightage 2,Weightage 3,Weightage 4,Weightage 5,Average/Percentage
+1,B.Tech CSE,120,150,Overall Event Satisfaction,5,18,30,42,25,82
+2,B.Tech ECE,95,120,Speaker Knowledge,4,12,28,31,20,79
+3,B.Tech ME,80,100,Event Organization,6,14,22,25,13,74
+4,B.Tech CSE,110,150,Content Quality,3,15,32,38,22,84
+5,B.Tech EE,70,90,Time Management,8,16,20,18,8,68
+6,MBA,130,160,Overall Event Satisfaction,2,10,26,52,40,88
+7,BCA,60,80,Speaker Interaction,5,10,18,20,7,71
+8,B.Sc IT,75,100,Technical Relevance,6,14,25,22,8,72
+9,B.Tech CSE,140,180,Learning Outcome,3,12,30,55,40,90
+10,B.Tech CE,85,110,Event Coordination,7,15,24,26,13,75
+11,M.Tech CSE,55,70,Depth of Content,1,6,14,20,14,87
+12,BBA,90,120,Overall Event Satisfaction,4,14,30,28,14,78
+13,B.Tech ECE,100,130,Audio Visual Quality,5,16,28,32,19,80
+14,B.Tech ME,78,100,Practical Exposure,6,18,24,20,10,73
+15,B.Sc CS,65,85,Event Planning,7,12,20,18,8,69
+16,B.Tech CSE,150,200,Overall Event Satisfaction,2,10,35,60,43,91
+17,MCA,88,110,Speaker Clarity,4,14,26,30,14,79
+18,BCA,72,90,Student Engagement,6,14,22,20,10,72
+19,B.Tech EE,82,105,Resource Availability,5,16,24,26,11,76
+20,MBA,125,150,Professional Value,3,10,28,45,39,89
+21,B.Tech CE,68,90,Event Timing,8,14,20,18,8,68
+22,B.Sc IT,74,95,Hands-on Sessions,5,13,24,22,10,74
+23,B.Tech ME,90,120,Overall Satisfaction,6,18,30,26,10,77
+24,M.Tech ME,60,75,Content Depth,2,8,16,22,12,85
+25,B.Tech CSE,135,170,Technical Knowledge,3,10,30,55,37,90
+26,BBA,85,110,Management Quality,4,16,28,26,11,77
+27,B.Sc CS,70,90,Learning Support,6,14,22,20,8,71
+28,B.Tech ECE,98,130,Session Flow,5,14,30,34,15,81
+29,MCA,92,120,Overall Event Satisfaction,4,12,28,34,14,80
+30,B.Tech EE,75,100,Event Resources,7,15,22,20,11,73
+31,B.Tech CSE,145,190,Practical Knowledge,2,9,28,60,46,92
+32,B.Sc IT,68,85,Interaction Level,6,12,20,18,12,70
+33,B.Tech ME,88,110,Speaker Expertise,5,14,26,30,13,79
+34,MBA,118,150,Industry Relevance,3,11,25,45,34,88
+35,BCA,66,85,Overall Satisfaction,6,14,22,18,6,70
+36,B.Tech CE,72,95,Event Scheduling,7,15,20,18,7,69
+37,B.Sc CS,78,100,Learning Effectiveness,5,15,26,24,8,75
+38,M.Tech CSE,62,80,Research Value,2,8,18,30,14,86
+39,B.Tech EE,85,110,Speaker Communication,4,16,24,28,13,78
+40,BBA,92,120,Event Management,3,14,30,32,13,80
+41,B.Tech ME,95,125,Practical Sessions,6,18,28,30,13,78
+42,B.Sc IT,70,90,Technical Tools Used,5,14,22,20,9,73
+43,BCA,64,85,Student Participation,7,13,20,18,6,69
+44,B.Tech CSE,155,210,Overall Learning,2,9,30,65,49,93
+45,MBA,122,160,Professional Exposure,3,10,26,48,35,89
+46,B.Tech CE,80,105,Event Flow,6,14,24,26,10,75
+47,B.Sc CS,73,95,Concept Clarity,5,15,24,22,7,74
+48,MCA,90,120,Overall Experience,4,12,28,32,14,80
+49,B.Tech ECE,105,140,Technical Depth,3,14,32,38,18,83
+50,B.Tech EE,88,115,Overall Satisfaction,5,16,26,28,13,78
